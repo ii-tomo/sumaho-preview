@@ -22,3 +22,4 @@
 ## 注意
 - 既存ポータル(`iitomos-tools`等)には統合しない
 - `dev/apps/_drafts/` から独立した新規リポジトリとして管理する
+- Cloudflare Pagesは必ずGitHub連携で運用する。`wrangler pages deploy`の手動デプロイだけではなく、GitHubへのpushで自動反映される設定にする
